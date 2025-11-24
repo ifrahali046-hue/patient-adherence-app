@@ -1,0 +1,11 @@
+patient-medication-adherence-app/
+│
+├── app.py                    # Main entry Python file
+├── requirements.txt          # Python dependencies
+├── README.md                 # Project description
+├── patient_medication_adherence/
+│     ├── __init__.py
+│     ├── models.py
+│     ├── routes.py
+│     └── ...
+└── ...
