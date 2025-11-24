@@ -18,7 +18,8 @@ model = joblib.load('logistic_regression_model.pkl')
 # We need to explicitly define the path here since `path` is not globally available in the Streamlit app context.
 # From the notebook history, the path was '/root/.cache/kagglehub/datasets/vipulshahi/patient-adherence-dataset/versions/1'
 # so the full path to the CSV is '/root/.cache/kagglehub/datasets/vipulshahi/patient-adherence-dataset/versions/1/patient_adherence_dataset.csv'
-df_original = pd.read_csv('/root/.cache/kagglehub/datasets/vipulshahi/patient-adherence-dataset/versions/1/patient_adherence_dataset.csv')
+df_original = pd.read_csv('patient_adherence_dataset.csv')
+
 
 st.title('Patient Adherence Prediction App')
 st.write('This application predicts patient adherence based on various factors.')
